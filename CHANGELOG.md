@@ -2,6 +2,17 @@
 
 What changed in each version of Bento. Download the latest from the [Releases page](../../releases/latest).
 
+## 0.17.2 — November 30, 2026
+
+### New
+
+- Edit Image: crop, straighten, turn, mirror and resize pictures (smaller or bigger), and add text boxes, arrows, shapes, drawings and other pictures — the same tools as PDF Pages. What you add stays on the same spot of the picture when you crop or turn it. Save as JPEG, PNG or HEIC, or ⌘C to copy. Also in Finder’s right-click menu.
+- Edit Image also adjusts color (auto-enhance, brightness, contrast, saturation, warmth, sharpen, and filters like Black & White, Sepia and Vintage), hides names, numbers and faces (pixelate, blur or a black box), adds numbered steps that renumber themselves, and gives pictures a border, rounded corners and a shadow.
+
+### Improved
+
+- PDF Pages can mirror picture pages, and objects on a “fit the picture” page now follow it when it's cropped or turned.
+
 ## 0.17.1 — November 30, 2026
 
 ### New
