@@ -2,6 +2,16 @@
 
 What changed in each version of Bento. Download the latest from the [Releases page](../../releases/latest).
 
+## 0.17.1 — November 30, 2026
+
+### New
+
+- Compress Images: make photos and screenshots smaller and keep their format — pick Small, Balanced or High, or a size limit like 1 MB. PNG screenshots and graphics usually get 65–85% smaller by reducing them to 256 well-chosen colors, with transparency kept (switch it off to keep every color). Pictures are turned upright, the location is removed, and nothing is ever saved bigger. Also in Finder’s right-click menu, Workflows and for AI apps.
+
+### Improved
+
+- The first-launch guide in the download now lists every tool and has the first-launch steps in Thai.
+
 ## 0.17.0 — October 22, 2026
 
 ### New
